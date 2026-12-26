@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "coordinateFrame": "shared 96-view COLMAP / Brush world coordinates; viewer model transform is identity Sim(3)",
+  "camera": {
+    "target": [
+      0.3457165956,
+      0.3532059193,
+      -0.0352306366
+    ],
+    "up": [
+      0,
+      -1,
+      0
+    ],
+    "distance": 3.8284768756926626,
+    "yawZeroDegrees": 17.274306827473186,
+    "fovDegrees": 14.8
+  },
+  "models": {
+    "original": {
+      "label": "EViL 原本",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1497025,
+      "spzSha256": "6a3a68eb6239271c22b86a1f18d2305b8e26f695b462c3d1f19682ee92d81086",
+      "plyFile": "Original.ply",
+      "plySha256": "ef3dae92f54d2f55b9424dd1b5033802aa92aa85a59b2947cddfc04f6b079d10",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "source_to_reference": {
+          "scale": 1.001411917406492,
+          "rotation_matrix_row_vector": [
+            [
+              0.9999999075718096,
+              -0.00015622532164149292,
+              -0.0004005621098786797
+            ],
+            [
+              0.00015609346555853858,
+              0.9999999336351204,
+              -0.0003291877576747974
+            ],
+            [
+              0.00040061351076217737,
+              0.00032912520212070195,
+              0.9999998655926966
+            ]
+          ],
+          "translation": [
+            -0.00084015043445832,
+            -0.00007615382055021923,
+            -0.00012987024579735572
+          ],
+          "rotation_angle_degrees": 0.031024507584445075
+        },
+        "nearest_surface_residual": {
+          "median_units": 0.004751976083909534,
+          "p90_units": 0.011241299533606508,
+          "trimmed_mean_units": 0.003546424096519226
+        },
+        "icp_iterations": 40,
+        "source_points": 46251,
+        "reference_points": 51269
+      }
+    },
+    "repair": {
+      "label": "EViL 604 scale",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1496631,
+      "spzSha256": "22d8a9a210505099a7b5d8c9a6092f48186e03d8000def269dfac072b3130752",
+      "plyFile": "Repair_Best_604_scale.ply",
+      "plySha256": "17d37ede7fdf93dcf08fe5f8da3bf80381536e050a84082074c00b9b04e8b10c",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "source_to_reference": {
+          "scale": 1.001411917406492,
+          "rotation_matrix_row_vector": [
+            [
+              0.9999999075718096,
+              -0.00015622532164149292,
+              -0.0004005621098786797
+            ],
+            [
+              0.00015609346555853858,
+              0.9999999336351204,
+              -0.0003291877576747974
+            ],
+            [
+              0.00040061351076217737,
+              0.00032912520212070195,
+              0.9999998655926966
+            ]
+          ],
+          "translation": [
+            -0.00084015043445832,
+            -0.00007615382055021923,
+            -0.00012987024579735572
+          ],
+          "rotation_angle_degrees": 0.031024507584445075
+        },
+        "nearest_surface_residual": {
+          "median_units": 0.004751976083909534,
+          "p90_units": 0.011241299533606508,
+          "trimmed_mean_units": 0.003546424096519226
+        },
+        "icp_iterations": 40,
+        "source_points": 46251,
+        "reference_points": 51269
+      }
+    },
+    "refine": {
+      "label": "EViL 局所再最適化",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1496729,
+      "spzSha256": "a3c9466818f61588a87594e403096ef1add8afd1a87b1fedd62b73c2c6d06cef",
+      "plyFile": "LocalRefine_500it.ply",
+      "plySha256": "87d661c402575deba7a416ef699021f5ed533a195971588367064de8115fb99e",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "source_to_reference": {
+          "scale": 1.001411917406492,
+          "rotation_matrix_row_vector": [
+            [
+              0.9999999075718096,
+              -0.00015622532164149292,
+              -0.0004005621098786797
+            ],
+            [
+              0.00015609346555853858,
+              0.9999999336351204,
+              -0.0003291877576747974
+            ],
+            [
+              0.00040061351076217737,
+              0.00032912520212070195,
+              0.9999998655926966
+            ]
+          ],
+          "translation": [
+            -0.00084015043445832,
+            -0.00007615382055021923,
+            -0.00012987024579735572
+          ],
+          "rotation_angle_degrees": 0.031024507584445075
+        },
+        "nearest_surface_residual": {
+          "median_units": 0.004751976083909534,
+          "p90_units": 0.011241299533606508,
+          "trimmed_mean_units": 0.003546424096519226
+        },
+        "icp_iterations": 40,
+        "source_points": 46251,
+        "reference_points": 51269
+      }
+    },
+    "brushRgb": {
+      "label": "Brush RGB",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1496490,
+      "spzSha256": "cd0061dfa2adf730027c1cce2517af8a756d89c551d411f312bfa3f4f696aede",
+      "plyFile": "brush_30k_60k.ply",
+      "plySha256": "2e325c504634d5986c39c0e0f6642da7e57d8343a3dfcce89afe5f9fce70fe05",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "decision": "identity; same Brush/96-view camera frame"
+      }
+    },
+    "rgba": {
+      "label": "Brush RGBA",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1507964,
+      "spzSha256": "05a3a6d3eabdd858595977ec4d92db0b33a0961ee53ff3bd40889a705d8b0eff",
+      "plyFile": "background_alpha_30000.ply",
+      "plySha256": "0d45080f3b97b50b496fa8fea6f1aa6ca0b323e7a4f124885b5cabc5e1c497f3",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "source_to_reference": {
+          "scale": 1.0027405553751334,
+          "rotation_matrix_row_vector": [
+            [
+              0.9999998753636363,
+              0.00033924103932190896,
+              -0.0003663171207540907
+            ],
+            [
+              -0.00033965376065253383,
+              0.9999993070231195,
+              -0.0011272038886645695
+            ],
+            [
+              0.00036593447308289485,
+              0.0011273281691608192,
+              0.9999992976113338
+            ]
+          ],
+          "translation": [
+            -0.0008956242515138792,
+            -0.00037453294084408153,
+            -0.000015039580606123512
+          ],
+          "rotation_angle_degrees": 0.07063902997682926
+        },
+        "nearest_surface_residual": {
+          "median_units": 0.0045222391599044134,
+          "p90_units": 0.012323901732514247,
+          "trimmed_mean_units": 0.0033471759377753335
+        },
+        "icp_iterations": 40,
+        "source_points": 53039,
+        "reference_points": 51269
+      }
+    },
+    "rgbaRepair": {
+      "label": "Brush RGBA + 604 scale",
+      "spzVersion": 4,
+      "gaussianCount": 60330,
+      "spzBytes": 1507427,
+      "spzSha256": "0ed663483c3295a612eb3c8aef2385e68f950d425afa465242b60154e11d2f3a",
+      "plyFile": "background_alpha_spike_repair_top1pct_scale025.ply",
+      "plySha256": "d86929a30267cd22dfa58d31314cd635be6d6c26085591f1133410f5db8cc05a",
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sim3Diagnostic": {
+        "source_to_reference": {
+          "scale": 1.0027168927838213,
+          "rotation_matrix_row_vector": [
+            [
+              0.9999998756266834,
+              0.00032253444743672523,
+              -0.00038041839920592883
+            ],
+            [
+              -0.0003229536944373794,
+              0.999999340072781,
+              -0.0011025220754148672
+            ],
+            [
+              0.00038006254681128773,
+              0.0011026447958181126,
+              0.9999993198632319
+            ]
+          ],
+          "translation": [
+            -0.0008888551997932718,
+            -0.0003681585783760596,
+            -0.000016027263656074093
+          ],
+          "rotation_angle_degrees": 0.06933588296843486
+        },
+        "nearest_surface_residual": {
+          "median_units": 0.004526673222012749,
+          "p90_units": 0.012404612161367679,
+          "trimmed_mean_units": 0.0033508780959680333
+        },
+        "icp_iterations": 40,
+        "source_points": 53127,
+        "reference_points": 51269
+      }
+    }
+  }
+}
